@@ -1,13 +1,13 @@
 use std::path::Path;
 use std::time::{Duration, Instant};
 
-use crate::core::cart::Cartridge;
-use crate::core::cpu::Cpu;
-use crate::core::io::{IrqCtrl, Clock};
-use crate::core::ppu::Ppu;
-use crate::core::sys::Scheduler;
+use crate::cart::Cartridge;
+use crate::cpu::Cpu;
+use crate::io::{IrqCtrl, Clock};
+use crate::ppu::Ppu;
+use crate::sys::Scheduler;
 
-use crate::core::mem::{BusView,
+use crate::mem::{BusView,
     HRAM_BASE_ADDR, Hram, RAM_BASE_ADDR, Ram, Result,
 };
 

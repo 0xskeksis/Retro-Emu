@@ -1,0 +1,9 @@
+[package]
+name = "retroemu-core"
+version.workspace = true
+edition.workspace = true
+autotests = false
+
+[dependencies]
+automod.workspace = true
+thiserror.workspace = true

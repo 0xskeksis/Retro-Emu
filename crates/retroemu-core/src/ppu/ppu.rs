@@ -1,5 +1,5 @@
-use crate::core::io::{Irq, IrqSet};
-use crate::core::mem::{
+use crate::io::{Irq, IrqSet};
+use crate::mem::{
     OAM_BASE_ADDR, Oam,
     VRAM_BASE_ADDR, Vram,
 };

@@ -1,4 +1,4 @@
-use crate::core::mem::{AddressError, Result,
+use crate::mem::{AddressError, Result,
     Hram, HRAM_BASE_ADDR, HRAM_END_ADDR,
     Ram,  RAM_BASE_ADDR,  RAM_END_ADDR,
     OAM_BASE_ADDR, OAM_END_ADDR,
@@ -9,11 +9,11 @@ use crate::core::mem::{AddressError, Result,
     EROM_BASE_ADDR, EROM_END_ADDR,
     INTERRUPT_IE_ADDR
 };
-use crate::core::io::{IoDevice, IoReg, Irq, IrqCtrl, IrqReg, IrqSet};
-use crate::core::ppu::Ppu;
-use crate::core::cart::Cartridge;
-use crate::core::sys::Scheduler;
-use crate::core::io::Clock;
+use crate::io::{IoDevice, IoReg, Irq, IrqCtrl, IrqReg, IrqSet};
+use crate::ppu::Ppu;
+use crate::cart::Cartridge;
+use crate::sys::Scheduler;
+use crate::io::Clock;
 
 #[derive(Debug, Hash, PartialEq, Eq, PartialOrd, Ord)]
 pub struct BusView<'a>
@@ -146,5 +146,5 @@ impl BusView<'_>
 
 
 #[cfg(test)]
-#[path = "../../../tests/bus.rs"]
+#[path = "../../tests/bus.rs"]
 mod tests;

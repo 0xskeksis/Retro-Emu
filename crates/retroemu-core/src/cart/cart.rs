@@ -8,7 +8,7 @@
  * Every end offset is +1 to get the good size
  */
 
-use crate::core::mem::{Result, AddressError,
+use crate::mem::{Result, AddressError,
     Ram,ERAM_BASE_ADDR,
     Rom,ROM_BASE_ADDR, EROM_BASE_ADDR,
 };

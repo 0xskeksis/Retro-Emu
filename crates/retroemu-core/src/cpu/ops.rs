@@ -1,6 +1,6 @@
 use std::marker::PhantomData;
-use crate::core::cpu::{Cpu, Register};
-use crate::core::mem::{Bus, Result};
+use crate::cpu::{Cpu, Register};
+use crate::mem::{Bus, Result};
 
 pub type OpcodeHandler<B> = fn(&mut Cpu, &mut B, u8) -> Result<()>;
 
