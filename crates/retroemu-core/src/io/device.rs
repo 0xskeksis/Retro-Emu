@@ -1,4 +1,4 @@
-use crate::core::io::IrqSet;
+use crate::io::IrqSet;
 
 /// A hardware block exposing memory-mapped registers.
 ///

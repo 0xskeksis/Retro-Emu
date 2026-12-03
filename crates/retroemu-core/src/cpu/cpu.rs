@@ -1,6 +1,6 @@
-use crate::core::cpu::{Register, Flag};
-use crate::core::mem::{Bus, Result};
-use crate::core::cpu::ops::Opcodes;
+use crate::cpu::{Register, Flag};
+use crate::mem::{Bus, Result};
+use crate::cpu::ops::Opcodes;
 
 #[derive(Debug, Clone, Hash, PartialEq, Eq, PartialOrd, Ord, Default)]
 pub struct Cpu {

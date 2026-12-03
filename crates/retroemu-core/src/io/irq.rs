@@ -7,7 +7,7 @@
 
 use std::ops::{BitAnd, BitOr, BitOrAssign};
 
-use crate::core::io::IoDevice;
+use crate::io::IoDevice;
 
 //
 // ╔═════════════════════════[ IrqReg : Io registers ]═════════════════════════╗

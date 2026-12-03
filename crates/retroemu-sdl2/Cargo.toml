@@ -1,0 +1,12 @@
+[package]
+name = "retroemu-sdl2"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+retroemu-core.workspace = true
+sdl2.workspace = true
+
+[features]
+default = ["bundled"]
+bundled = ["sdl2/bundled"]

@@ -1,11 +1,9 @@
-mod core;
-
 use std::env;
 
-use crate::core::emulator::Emulator;
+use retroemu_core::Emulator;
 
 
-const HELP_STRING: &str = "Usage: cargo run -- <ROM>";
+const HELP_STRING: &str = "Usage: cargo run -p retroemu-cli -- <ROM>";
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     if env::args().len() != 2{

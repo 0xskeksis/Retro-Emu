@@ -1,6 +1,6 @@
-pub use crate::core::io::{Clock, Register as ClockReg};
-pub use crate::core::io::IoDevice;
-pub use crate::core::io::{Irq, IrqSet, IrqCtrl, IrqReg};
+pub use crate::io::{Clock, Register as ClockReg};
+pub use crate::io::IoDevice;
+pub use crate::io::{Irq, IrqSet, IrqCtrl, IrqReg};
 
 /// Any register reachable through the IO space (plus IE at FFFF).
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]

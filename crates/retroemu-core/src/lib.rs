@@ -3,19 +3,19 @@ pub use emulator::Emulator;
 
 pub mod cpu
 {
-    automod::dir!("src/core/cpu");
+    automod::dir!("src/cpu");
     pub use reg::{Register, Flag};
     pub use cpu::Cpu;
 }
 pub mod cart
 {
-    automod::dir!("src/core/cart");
+    automod::dir!("src/cart");
     pub use cart::{Cartridge, Model};
 }
 
 pub mod io
 {
-    automod::dir!("src/core/io");
+    automod::dir!("src/io");
     pub use device::IoDevice;
     pub use io::IoReg;
     pub use irq::{Irq, IrqSet, IrqCtrl, IrqReg};
@@ -23,7 +23,7 @@ pub mod io
 }
 pub mod mem
 {
-    automod::dir!("src/core/mem");
+    automod::dir!("src/mem");
     pub use mem::{Memory, Result, AddressError,
         Ram,  RAM_BASE_ADDR,  RAM_END_ADDR,
         Rom,  ROM_BASE_ADDR,  ROM_END_ADDR,
@@ -38,11 +38,11 @@ pub mod mem
 }
 pub mod sys
 {
-    automod::dir!("src/core/sys");
+    automod::dir!("src/sys");
     pub use sched::Scheduler;
 }
 pub mod ppu {
-    automod::dir!("src/core/ppu");
+    automod::dir!("src/ppu");
     pub use ppu::Ppu;
 }
 

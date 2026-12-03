@@ -3,7 +3,7 @@
 //! - `Register`: the four IO registers (DIV, TIMA, TMA, TAC)
 //! - `Clock`:    the hardware block holding the registers and internal counter
 
-use crate::core::io::{Irq, IrqSet, IoDevice};
+use crate::io::{Irq, IrqSet, IoDevice};
 
 
 //
